@@ -1,9 +1,9 @@
 package ec.com.uce;
 
-import java.time.LocalDate;
+import java.time.LocalDateTime;
 
-import ec.com.uce.application.service.MascotaService;
-import ec.com.uce.domain.model.Mascota;
+import ec.com.uce.application.service.MatriculaService;
+import ec.com.uce.domain.model.Matricula;
 import io.quarkus.runtime.Quarkus;
 import io.quarkus.runtime.QuarkusApplication;
 import io.quarkus.runtime.annotations.QuarkusMain;
@@ -20,25 +20,35 @@ public class Main {
     public static class App implements QuarkusApplication {
 
         @Inject
-        private MascotaService mascotaService;
+        private MatriculaService matriculaService;
 
         @Override
         public int run(String... args) {
-            System.out.println("Prueba Mascota");
 
-           /* Mascota mascota = new Mascota();
-            mascota.setNombre("Max");
-            mascota.setEspecie("Perro");
-            mascota.setFechaNacimiento(LocalDate.of(2022, 5, 10));
+    
+            String nombreHilo = Thread.currentThread().getName();
+            System.out.println("Nombre del hilo Main: " + nombreHilo);
+            System.out.println("Id: " + Thread.currentThread().threadId());
 
-            mascotaService.guardar(mascota);*/
+            System.out.println("Iniciando Registro de Matrícula");
 
-             Mascota mB = mascotaService.buscarPorId(1);
-             System.out.println("Nombre de la mascota: " + mB.getNombre());
-             System.out.println("Especie: " + mB.getEspecie());
+     
+            Matricula matriculaPrueba = new Matricula();
+            matriculaPrueba.setEstudianteId("1755842190");
+            matriculaPrueba.setCodigoCarrera("SOFTWARE-027");
+            matriculaPrueba.setFechaMatricula(LocalDateTime.now());
+            this.matriculaService.guardar(matriculaPrueba);
+
+           
+            System.out.println("\nEjecutando consulta de verificación por ID...");
+            Matricula verificada = this.matriculaService.buscarPorId(1);
+            if (verificada != null) {
+                System.out.println("Confirmación de Matrícula para Estudiante: " + verificada.getEstudianteId());
+            }
+
+            System.out.println("Fin del Proceso de Matrícula");
+
             return 0;
         }
-
     }
-
 }
