@@ -14,12 +14,12 @@ public class MascotaService {
     private MascotaRepositoryImpl mascotaRepositoryImpl;
 
     public void guardar(Mascota mascota) {
-        mascota.persist();
-        // mascotaRepositoryImpl.persist(mascota);
+        //mascota.persist();
+        mascotaRepositoryImpl.persist(mascota);
     }
 
     public Mascota buscarPorId(Integer id) {
-        return Mascota.findById(id);
-        // return mascotaRepositoryImpl.findById(id);
+        //return Mascota.findById(id);
+        return mascotaRepositoryImpl.findById(id);
     }
 }

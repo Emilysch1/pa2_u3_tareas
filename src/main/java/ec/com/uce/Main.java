@@ -1,9 +1,11 @@
 package ec.com.uce;
 
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 
-import ec.com.uce.application.service.MatriculaService;
-import ec.com.uce.domain.model.Matricula;
+import ec.com.uce.application.service.EstudianteService;
+
+import ec.com.uce.domain.model.Estudiante;
+
 import io.quarkus.runtime.Quarkus;
 import io.quarkus.runtime.QuarkusApplication;
 import io.quarkus.runtime.annotations.QuarkusMain;
@@ -20,33 +22,46 @@ public class Main {
     public static class App implements QuarkusApplication {
 
         @Inject
-        private MatriculaService matriculaService;
+        private EstudianteService estudianteService;
 
         @Override
         public int run(String... args) {
 
-    
             String nombreHilo = Thread.currentThread().getName();
             System.out.println("Nombre del hilo Main: " + nombreHilo);
             System.out.println("Id: " + Thread.currentThread().threadId());
 
-            System.out.println("Iniciando Registro de Matrícula");
+            System.out.println("=========================================");
+            System.out.println("Iniciando prueba de estudiante");
+            System.out.println("=========================================");
 
-     
-            Matricula matriculaPrueba = new Matricula();
-            matriculaPrueba.setEstudianteId("1755842190");
-            matriculaPrueba.setCodigoCarrera("SOFTWARE-027");
-            matriculaPrueba.setFechaMatricula(LocalDateTime.now());
-            this.matriculaService.guardar(matriculaPrueba);
+            // 1. Crear y guardar inicialmente
+            Estudiante estudiante = new Estudiante();
+            estudiante.setCedula("1755842190");
+            estudiante.setNombre("Emily");
+            estudiante.setApellido("Chango");
+            estudiante.setGenero("Femenino");
+            estudiante.setFechaNacimiento(LocalDate.of(1999, 6, 9));
 
-           
-            System.out.println("\nEjecutando consulta de verificación por ID...");
-            Matricula verificada = this.matriculaService.buscarPorId(1);
-            if (verificada != null) {
-                System.out.println("Confirmación de Matrícula para Estudiante: " + verificada.getEstudianteId());
-            }
+            estudianteService.guardar(estudiante);
+            System.out.println("ESTUDIANTE AÑADIDO: " + estudiante + "\n");
 
-            System.out.println("Fin del Proceso de Matrícula");
+            // Guardamos el ID que la base de datos le asignó automáticamente
+            Integer idEstudiante = estudiante.getId();
+
+            Integer idExistente = 6; 
+
+            // 1. Buscar
+            Estudiante estudiante1 = estudianteService.buscarPorId(idExistente);
+
+            // 2. Actualizar
+            estudiante.setNombre("Emily Susana");
+            estudianteService.actualizar(estudiante1);
+            System.out.println("[INFO] Actualizado: " + estudiante1);
+
+            // 3. Eliminar
+           /*  estudianteService.eliminar(estudiante1);
+            System.out.println("[INFO] Eliminado con éxito.\n");*/
 
             return 0;
         }
