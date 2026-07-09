@@ -1,0 +1,30 @@
+Fecha/Hora: 2026-07-08T19:09:48.191683500
+Método: guardar
+Tiempo de Ejecución: 336 ms
+Argumentos: [13: Emily Chango]
+--------------------------------------------------
+Fecha/Hora: 2026-07-08T19:17:33.314220
+Método: guardar
+Tiempo de Ejecución: 242 ms
+Argumentos: [14: Emily Chango]
+--------------------------------------------------
+Fecha/Hora: 2026-07-08T19:20:04.629251700
+Método: guardar
+Tiempo de Ejecución: 249 ms
+Argumentos: [15: Emily Chango1999-06-09]
+--------------------------------------------------
+Fecha/Hora: 2026-07-08T19:20:55.763229300
+Método: guardar
+Tiempo de Ejecución: 234 ms
+Argumentos: [16: Emily Chango1999-06-09]
+--------------------------------------------------
+Fecha/Hora: 2026-07-08T19:21:55.338423100
+Método: guardar
+Tiempo de Ejecución: 290 ms
+Argumentos: [17: Emily - Chango - 1999-06-09]
+--------------------------------------------------
+Fecha/Hora: 2026-07-08T19:22:26.894163500
+Método: guardar
+Tiempo de Ejecución: 274 ms
+Argumentos: [18: Emily Chango - 1999-06-09]
+--------------------------------------------------

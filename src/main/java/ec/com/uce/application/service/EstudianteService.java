@@ -13,7 +13,7 @@ public class EstudianteService {
     @Inject
     private EstudianteRepositoryImpl estudianteRepositoryImpl;
 
-    @MedirTiempo
+    @Archivo
     public void guardar(Estudiante estudiante) {
         this.estudianteRepositoryImpl.persist(estudiante);
     }
@@ -22,12 +22,12 @@ public class EstudianteService {
         return this.estudianteRepositoryImpl.findById(id);
     }
 
-    @MedirTiempo
+   
     public void actualizar(Estudiante estudiante) {
         this.estudianteRepositoryImpl.getEntityManager().merge(estudiante);
     }
 
-    @MedirTiempo
+    
     public void eliminar(Estudiante estudiante) {
         this.estudianteRepositoryImpl.delete(estudiante);
     }

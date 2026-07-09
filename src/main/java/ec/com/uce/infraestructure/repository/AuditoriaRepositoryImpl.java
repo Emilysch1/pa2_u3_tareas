@@ -9,7 +9,4 @@ import jakarta.transaction.Transactional;
 @Transactional
 public class AuditoriaRepositoryImpl implements PanacheRepositoryBase<Auditoria, Integer> {
 
-    public void guardarAuditoriaNuevaTransaccion(Auditoria auditoria) {
-        this.persist(auditoria);
-    }
 }

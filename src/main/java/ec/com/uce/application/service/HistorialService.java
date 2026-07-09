@@ -13,7 +13,7 @@ public class HistorialService {
     @Inject
     private HistorialRepositoryImpl historialRepositoryImpl;
 
-    @MedirTiempo
+   @Auditar
     public void guardar(Historial historial) {
         String nombreHilo = Thread.currentThread().getName();
         System.out.println("Nombre del HistorialService: " + nombreHilo);

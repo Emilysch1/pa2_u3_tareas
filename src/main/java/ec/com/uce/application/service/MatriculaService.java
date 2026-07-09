@@ -27,7 +27,7 @@ public class MatriculaService {
     @Inject
     private NotificacionService notificacionService;
 
-    @MedirTiempo
+   @Auditar
     public void guardar(Matricula matricula) {
         String nombreHilo = Thread.currentThread().getName();
         System.out.println("Nombre del MatriculaService: " + nombreHilo);

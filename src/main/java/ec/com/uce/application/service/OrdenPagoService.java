@@ -13,7 +13,7 @@ public class OrdenPagoService {
     @Inject
     private OrdenPagoRepositoryImpl ordenPagoRepositoryImpl;
 
-    @MedirTiempo
+    @Auditar
     public void guardar(OrdenPago ordenPago) {
         String nombreHilo = Thread.currentThread().getName();
         System.out.println("Nombre del OrdenPagoService: " + nombreHilo);

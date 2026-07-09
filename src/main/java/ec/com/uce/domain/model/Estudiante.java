@@ -88,7 +88,7 @@ public class Estudiante {
     public String toString() {
         return id + ": " +
                 nombre + " "
-                + apellido;
+                + apellido + " - " + fechaNacimiento;
     }
 
 }

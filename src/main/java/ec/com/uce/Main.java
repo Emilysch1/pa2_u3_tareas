@@ -44,24 +44,24 @@ public class Main {
             estudiante.setFechaNacimiento(LocalDate.of(1999, 6, 9));
 
             estudianteService.guardar(estudiante);
-            System.out.println("ESTUDIANTE AÑADIDO: " + estudiante + "\n");
+            System.out.println("ESTUDIANTE AÑADIDO: " + estudiante );
 
-            // Guardamos el ID que la base de datos le asignó automáticamente
+            // Guardamos el ID que la base de datos
             Integer idEstudiante = estudiante.getId();
 
-            Integer idExistente = 6; 
+            Integer idExistente = 8; 
 
-            // 1. Buscar
+            //  Buscar
             Estudiante estudiante1 = estudianteService.buscarPorId(idExistente);
 
-            // 2. Actualizar
+            //Actualizar
             estudiante.setNombre("Emily Susana");
             estudianteService.actualizar(estudiante1);
             System.out.println("[INFO] Actualizado: " + estudiante1);
 
-            // 3. Eliminar
+            // Eliminar
            /*  estudianteService.eliminar(estudiante1);
-            System.out.println("[INFO] Eliminado con éxito.\n");*/
+            System.out.println("[INFO] Eliminado con éxito.");*/
 
             return 0;
         }

@@ -4,20 +4,19 @@ import java.time.LocalDateTime;
 import java.util.Arrays;
 
 import ec.com.uce.domain.model.Auditoria;
-import ec.com.uce.infraestructure.repository.AuditoriaRepositoryImpl;
 import jakarta.annotation.Priority;
 import jakarta.inject.Inject;
 import jakarta.interceptor.AroundInvoke;
 import jakarta.interceptor.Interceptor;
 import jakarta.interceptor.InvocationContext;
 
-@MedirTiempo
+@Auditar
 @Interceptor
 @Priority(1)
-public class AuditoriaInterceptor {
-   
+public class AuditorInterceptor {
+
     @Inject
-    private AuditoriaRepositoryImpl auditoriaRepositoryImpl;
+    private AuditorService auditoriaService;
 
     @AroundInvoke
     public Object medirTiempo(InvocationContext context) throws Exception {
@@ -44,7 +43,7 @@ public class AuditoriaInterceptor {
             auditoria.setFechaHoraEjecucion(LocalDateTime.now());
             auditoria.setTiempoEjecucionMs(tiempoTotal);
 
-            this.auditoriaRepositoryImpl.guardarAuditoriaNuevaTransaccion(auditoria);
+            this.auditoriaService.guardar(auditoria);
         }
 
         return resultado;

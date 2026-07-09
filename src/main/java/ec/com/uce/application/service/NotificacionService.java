@@ -13,7 +13,7 @@ public class NotificacionService {
     @Inject
     private NotificacionRepositoryImpl notificacionRepositoryImpl;
 
-    @MedirTiempo
+    @Auditar
     public void guardar(Notificacion notificacion) {
         String nombreHilo = Thread.currentThread().getName();
         System.out.println("Nombre del NotificacionService: " + nombreHilo);
