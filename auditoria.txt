@@ -28,3 +28,2503 @@ Método: guardar
 Tiempo de Ejecución: 274 ms
 Argumentos: [18: Emily Chango - 1999-06-09]
 --------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.764715900
+Método: guardar
+Tiempo de Ejecución: 21 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@61016efd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.775833600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@11cb9048]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.779412500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2ad7f0c1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.781813600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@404b15e0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.784246800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3e708c47]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.787120100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@73f40211]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.790159200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@66b0a556]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.793285500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7e4c5875]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.795877300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4464f14f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.798707700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@17539758]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.801504300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@742a0af1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.804514700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@68b97bf1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.806926300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@b341120]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.809368900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@d6ae49]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.811772500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@248f5120]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.814180
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@74ac0b3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.816721500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c5c7c6b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.819063900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@194d3b4f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.821561600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@47157f17]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.824626700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@168b701e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.827129
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@59fbe980]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.829589100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@299c26b3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.832084600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@451d0950]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.835097600
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@85b8a6d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.837333200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@eead50f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.839984800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@468bc3df]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.842507300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6b7105d7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.845742600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3fade236]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.848203
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@67b71a61]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.850691700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7fbaa873]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.853655800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1c0645ee]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.856149600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4c6ab80a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.859144
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1351c7f4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.861556400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@39020cdd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.864649
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@17850726]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.867240800
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@e364734]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.869626600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@13c54f61]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.872063500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3a08dd20]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.876251400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@58b5170]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.880100400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3938b912]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.882544
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3f5713]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.884374800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7ca26be9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.887313600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@23fdb5dc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.889798700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5f716898]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.892525800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@250c2baa]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.896369900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4a9ee1c1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.898741500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@403fe1b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.901205600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@50e263ab]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.903601300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@14775366]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.906588800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@29da28c0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.910873500
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3232f8c6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.913931200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@710e3a10]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.917053500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5f4cab34]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.920206500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@27281435]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.923216700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2793cde]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.926323600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@227583b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.929209700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@38085640]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.931968400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5f6674c8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.934564900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@14322c36]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.936915800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c6c580b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.939863100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@562cb190]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.943527800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3a805fa9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.945918100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3fd68753]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.948910300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@71343ca2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.951273800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4227b325]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.953683700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7ae2d1df]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.956297600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@71053dcf]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.959361300
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2184de61]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.961787100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5e45efef]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.964890300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@32c5b1d1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.967249600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6af61903]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.970165100
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6d06a5ea]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.972593100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1ccd0532]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.975726200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3996443]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.979449600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@59fd4b32]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.981890900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@18c8c12]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.984626900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@759ced84]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.987199300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3d6f2408]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.990129200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@ef85c4c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.993671200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6bf1ad9d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.996746900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@79938daa]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:55.999137500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3d98a9f4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.002150600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@714e8837]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.004590200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@17b54ec6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.007574200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@72ae7f47]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.010654200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@a81afef]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.013298900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@f0b81b8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.016231
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@32f53de1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.018674300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@33a028bf]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.021694500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@34d907f3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.024139200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@678c5691]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.027137800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7c0d65b4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.029633600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4eda5f5a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.031984800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@32402fed]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.035072700
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@37fdcfea]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.037479
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@20ca3c64]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.039875600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3c7687a8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.042866600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@f7af88c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.045861300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@56a1e416]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.048321400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2779dbba]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.051284300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2fba433a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.053666300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@77dc60d9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.056071800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2e04ab60]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.058413
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@47c91111]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.062025
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3a973941]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.064411300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2e594c62]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.066812400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@258dbd62]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.069209500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2a43715b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.071646300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@299d1863]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.074583600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4d436b6e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.077647900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5eda909]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.080130700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3415d946]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.083148100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@750a91a7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.086178300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@23448c73]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.088610500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4b09dcf3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.090978
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@51cce33d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.094030500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@70eac70a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.096494500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@774aea70]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.098931900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@72a14e2e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.101403800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@44429e4c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.103848200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6236d359]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.105672800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@420fbc05]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.108102800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3aa74a54]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.110329700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6a4713b2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.113023200
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3ebfb9b8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.115424400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1efd5fe]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.117778100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@19aca7d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.120123
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5392837f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.123072
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@10a382cc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.125616500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6f9ce503]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.127983100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@380203af]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.129890700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7f4cf6ab]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.132197800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@73f5be6c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.134510100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7bc9e9ec]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.136916
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@53fe8241]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.139324
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4b9fdf3b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.141796300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@15c71efa]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.145341700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@21750327]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.147735800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@63e71c2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.150089300
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@336d1039]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.151897500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1ef0e860]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.154314500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1795aca2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.158049400
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@62d06ff3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.160410400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@39675748]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.162827500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@20cd0bec]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.164618800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1a0743eb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.166993400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7b4918af]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.169373300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7897cd99]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.171552200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@304d2b0c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.174465
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@10753ef5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.176892500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@234ac034]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.179339900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@65f73ac1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.181686300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3c3b6838]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.184131400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5806bdc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.186485900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@70be5038]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.189029800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c435ddc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.191435900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4b5e8ac4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.194298400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4d06d6f8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.196617400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4f3b60f0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.199031700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@79a06976]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.201395700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4617d42c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.203791500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3d5d7b00]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.206158500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2975b0bb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.208588400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5364973a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.210982500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2b2a9fce]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.212872300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7df974d0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.215443200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@790df3bc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.217268900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@ea776e0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.219729700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@718c5c15]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.222188800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@47e5f900]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.225203400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@51e37253]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.226961300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@64460ef9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.229352400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@77399a90]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.231709500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1f7c408e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.233559900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@55c7d8d8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.236393900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1a2355f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.238726
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3af4d2e1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.241101300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@47719d01]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.243487500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c9b9c2f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.245823300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3c035c2e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.248144100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@20fcf295]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.251213400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6b2efa1e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.253676700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1ba469b0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.256627200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3de0b4c6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.259169
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7a4f81b5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.261536
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@66ad6ae8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.264102
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5efc7664]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.266463900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6682bff9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.268865300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6046d8b5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.271214600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6d31147f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.273630700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@50c300eb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.276773300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@23cd107d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.280680800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7598f7c1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.283761700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@10ef87e1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.285890600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@58e3094f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.288249700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1366b4d6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.290647
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@21f27f84]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.293069200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4dce24d4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.296189300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@d27e553]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.297959
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2b413025]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.300321
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@19fd6496]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.302091900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@25a91bf9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.304769400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@17166f62]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.306939200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@35f4a5bd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.309498400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@475fbe41]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.311957400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2a440380]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.315007300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@e0d04d5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.317357900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1ec481e4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.319119900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@245389cb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.321492800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2e81c6c2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.323865700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@484c446b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.326318500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@723d3727]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.329537100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4a18f57a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.331929500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6a8f9d2d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.333721300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@404ae30b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.335552700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5b55702a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.337955800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@566bed1f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.341087300
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@401b640a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.344998
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@57de95b9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.348146
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@27fa6b48]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.351145100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2e7069bd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.353841100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3550634d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.356529500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@16804b03]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.359513500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6254d2b0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.362681400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4fc472c6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.365080900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@79383a78]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.367485400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6d74ae0f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.369865
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@29f13043]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.372405600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@45cf25f9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.374861400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7d1c3cc2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.377942100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@35d0e1b8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.381058
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1503ac69]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.383381900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@29dfa3dd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.385526
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@35b97008]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.388121400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7569a26]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.389931300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@f3e0e41]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.393078900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5b2b9530]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.396323900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@256c976d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.398681
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@16d8be4c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.401083600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@69ebf6d0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.404149500
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6e6e6cc8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.407130900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2ff84997]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.410122200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7c01b8fa]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.412858700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4a6a8cdc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.415295
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@577fb175]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.417747600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3a26eefc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.420413
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4b11472a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.422753500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@55833ef8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.425169100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7f5dd924]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.427550700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7201893d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.430662
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3368b840]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.433843900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7f50342b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.436424900
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6e55561c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.439363600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1063628a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.442552900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@66bf627e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.445544800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@18b0e3ee]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.448880800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5c11b352]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.452094100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@57edfd68]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.454513100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4a5cd979]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.457727500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@556cfc4f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.459604800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4365e93]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.461995800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3c88f5c0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.464691800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@10337439]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.467143500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@228f7cf4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.469969
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@147b7cf0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.471510400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6f26ad4a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.474532400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@643f8e2b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.476076500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3d0e2684]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.478640400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@725d5129]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.481121400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@284beed5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.483485400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@301d7321]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.485882800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7ceb49a0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.488254100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@64a79b0d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.490633100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@13edec0a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.493086100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@48b2112d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.495639800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6eb2e7d2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.498155800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@369566fa]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.499977900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4a64519e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.501712900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@12071a86]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.504162600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6b72e363]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.506507500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@764dea41]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.508322900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1ecdadb7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.510811500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@343457c2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.514347400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4821c3dc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.516099
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5127377b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.518483700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@22f488fd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.519985600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@34e84126]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.522251900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@72914b44]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.524005300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1a652682]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.526469900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1c50e653]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.528881400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6a47758e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.530619200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@12f4c8e9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.532969700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2116bd03]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.534733200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3aefa50c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.537037200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6bd55cda]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.539374500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5f5262c9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.541790300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4b383285]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.544788700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@c38292b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.547397700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4dca97fa]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.549946700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@142e0a0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.552363200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@be45617]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.554684
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@46585731]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.557091
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5fb47d47]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.559523800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@49e5d1f1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.562575
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@60986234]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.564920700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@647d50c9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.567309900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@18df4744]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.569064200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7fd267f7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.571849400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5cf833fb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.573988800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@528ddbb5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.576411100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@300a43c7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.578199
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5c8b67ee]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.580559700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4171f06f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.582902900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7d9ddb87]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.585240300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1f6bab88]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.587062900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@18580b9c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.589495100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@56646270]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.591283400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4536cad8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.593732800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7431e1d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.596073100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5f1ff182]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.598434100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2a1d6ff3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.600734200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@598e0062]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.602585800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@46225eb8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.604943200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6611341f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.607066600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@27b2add9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.609104900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@e96245d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.611620
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5a956ca9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.614226
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@35cb0a28]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.615973
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@725b52d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.618452900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@382ecd58]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.620182700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@49af0ed0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.622533400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2458c787]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.624917800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@efe82fc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.626671700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4074da76]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.629049100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@711c8526]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.630766100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@131a007d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.633283400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@69899980]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.635638500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@fc849ad]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.637431900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1ae8c8c7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.639157500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@59b23a0f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.641509400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7c52ed20]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.643245200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@319a5626]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.644964400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6d681e22]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.646490800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@25c223c2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.648523600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4e92f1b7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.650523800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2ddab525]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.652671500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@ee27b2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.654489800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3406d85e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.655921
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6dc09820]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.658172600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@154b7b20]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.660544200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@64690d8c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.662245100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@662fed77]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.664687300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@f47680a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.667003700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@411b90b9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.668143200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6d32f07b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.670525100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@74efecff]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.672953900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@405ccd50]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.675341800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5d5f03ba]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.678240400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@27148142]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.680875400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c17194b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.683334400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@a8777d4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.686358600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2fe0e7ed]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.688752700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c7d6dc2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.691146
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@38b4e447]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.694277600
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@9bc1d52]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.697183
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@214b5c07]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.699609300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@661f2691]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.701263900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@799670c9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.704330800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@10a9b424]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.707516400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6bf96952]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.710039300
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@74cde112]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.712739800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3e97c77a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.715780600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@63425c18]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.717543500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@43510adb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.719955600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@588fb6d2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.722024800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@58a306ae]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.724732700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@29f0233e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.727145500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@623cf309]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.729609500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4720f0ba]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.731401400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7760886]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.733160900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2f373285]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.734944500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2a9638d1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.736726100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6af3a819]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.739092200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5d76aff9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.741580500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4bc30dc8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.744665900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5088f4d1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.747672500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@27cc3db9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.749421200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4fad57de]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.751260400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1cd3beae]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.752458500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@b6aff99]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.754239800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4d0d2ab8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.756103100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@683b9760]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.757716800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@691c7207]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.759720600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@35d6de8a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.761741800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@11aa6a62]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.763855400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@259e7fa0]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.765852300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2f98ad5e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.766863100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2c3904a9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.769404300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6e829236]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.771406500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@38b79339]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.772402700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@52af2b2c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.774409900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@36d7719c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.777404900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4c3e4652]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.779553600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@48142ab7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.781155600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@63c98ed2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.783616300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6e1f58a6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.784983100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@502d8fe1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.787389400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@390556c1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.788878700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1615f02d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.791717
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@25b5021]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.794185700
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3e35850c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.796055600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2d956f55]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.797910600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@14386652]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.799713800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4c3ae6ac]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.802104300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5eb507c2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.803931400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@58dc2486]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.805760300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@f01c339]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.808142
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@14154bf3]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.810639400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6268d5a4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.812260700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5ba9257b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.814599500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5ab02d3c]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.816391500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6444af4a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.818212
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@40259393]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.819924900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5235f411]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.822335700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@9b7eaa6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.824749100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@48c82a25]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.827149200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@249d91a4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.829493400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@59f56c5a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.831267
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6fa15f18]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.832688300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6631d9cb]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.835080200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2e696418]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.836549600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5c0c5a33]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.838540400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@39b09735]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.840695900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5127fe49]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.843075400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@348b09d1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.846173200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@a6810b1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.848079600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@375c27f6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.850462700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@596742e2]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.852887600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@35ce1d9e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.854747400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7f697e0e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.856557700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@29dc9582]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.859004900
+Método: guardar
+Tiempo de Ejecución: 2 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4a4fb209]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.861497300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@fa86433]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.864100300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3b85f2c6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.866005600
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@763810b1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.867902600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@41503b85]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.870211600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@d955660]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.871543800
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@191296d6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.873529200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@2f19b0dd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.876467
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6fd53aa8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.878415
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@48d45764]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.880831
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@45fdcc8e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.882615400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@270003b4]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.884384700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@61467d86]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.886198700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@b4369bd]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.887397200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@20714de7]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.889175400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@74be7fe]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.891576800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@55b310dc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.894192800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@45ad8556]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.896014500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6f99f671]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.898016500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3735886b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.899786600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7a4d4ba1]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.901605300
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@5363f68b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.903446300
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7369b8e8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.905277500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6884003e]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.906478400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@78845ecc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.908924200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@349f28f9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.911478700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@a8f687a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.913314800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@42421ce5]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.915234400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@186a585f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.917185800
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@55ff634b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.918884700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@24421d36]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.920682900
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@76b5886f]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.923089900
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3c578e46]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.924985100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@121c57bc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.927509
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@26834364]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.929305
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7caf512b]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.931714400
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7c0ac546]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.933456700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@cdbcccc]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.935227100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@30ff2650]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.937015500
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@36df0f6d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.938189700
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1c55dc05]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.940735200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4ebadeef]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.943205400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7beacce]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.944976100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@49d46f33]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.947297
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7b5337f8]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.949082
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6306c3db]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.950884200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@112cdba9]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.952745600
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@7beb8348]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.954695100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1965973a]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.956596500
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4ca897d6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.959009700
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@3b2eec79]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.960842200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@1cf8c997]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.963265100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@29114175]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.965032100
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@218f65a6]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.967389400
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@6d0e08ca]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.969221
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@37e0d08d]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.971125200
+Método: guardar
+Tiempo de Ejecución: 0 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@14d935ed]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.973679200
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@4e21d085]
+--------------------------------------------------
+Fecha/Hora: 2026-07-10T14:08:56.976471100
+Método: guardar
+Tiempo de Ejecución: 1 ms
+Argumentos: [ec.com.uce.domain.model.Vehiculo@53f4d9d3]
+--------------------------------------------------

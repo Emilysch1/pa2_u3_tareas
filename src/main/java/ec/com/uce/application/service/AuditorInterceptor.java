@@ -32,11 +32,15 @@ public class AuditorInterceptor {
             String nombreMetodo = context.getMethod().getName();
             String argumentos = Arrays.toString(context.getParameters());
 
+           
+            if (argumentos.length() > 255) {
+                argumentos = argumentos.substring(0, 250) + "...";
+            }
+
             System.out.println(" Método ejecutado: " + nombreMetodo);
-            System.out.println("Argumentos: " + argumentos);
             System.out.println("Tiempo de ejecución: " + tiempoTotal + " ms\n");
 
-            // Crear entidad para la base de datos
+         
             Auditoria auditoria = new Auditoria();
             auditoria.setNombreMetodo(nombreMetodo);
             auditoria.setArgumentos(argumentos);
